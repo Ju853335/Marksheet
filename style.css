@@ -1,0 +1,85 @@
+body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #4f46e5, #3b82f6);
+            padding: 30px;
+            color: #333;
+        }
+        .container {
+            background: #ffffff;
+            padding: 25px;
+            max-width: 650px;
+            margin: auto;
+            border-radius: 18px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            animation: fadeIn 0.5s ease;
+        }
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);} 
+            to {opacity: 1; transform: translateY(0);} 
+        }
+        h2, h3 {
+            text-align: center;
+            color: #1e3a8a;
+        }
+        input[type="number"] {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 15px;
+            margin-top: 5px;
+            transition: 0.3s;
+        }
+        input[type="number"]:focus {
+            border-color: #3b82f6;
+            box-shadow: 0 0 8px rgba(59,130,246,0.4);
+            outline: none;
+        }
+        label {
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        th {
+            background: #1e3a8a;
+            color: #fff;
+            padding: 12px;
+        }
+        td {
+            padding: 12px;
+            background: #f8fafc;
+        }
+        tr:nth-child(even) td {
+            background: #eef2ff;
+        }
+        #marksheet {
+            display: none;
+            margin-top: 25px;
+        }
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #3b82f6;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        button:hover {
+            background: #1e40af;
+            transform: scale(1.03);
+        }
+        #overallStatus {
+            font-weight: bold;
+            font-size: 20px;
+        }
+        
